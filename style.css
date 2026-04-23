@@ -170,3 +170,50 @@
     border-radius: 5px;
     font-size: 14px;
 }
+
+.container4{
+    text-align: center;
+    padding: 40px;
+    background-color: antiquewhite;
+}
+
+/* Text */
+.heading{
+    font-size: 40px;
+    margin-bottom: 10px;
+    background-color: antiquewhite;
+    color: red;
+}
+
+.par{
+    color: gray;
+    margin-bottom: 30px;
+}
+
+/* Image section (row me layega) */
+.image-section{
+    display: flex;
+    justify-content: center;
+    gap: 80px;
+}
+
+/* Card style */
+.card{
+    text-align: center;
+    transition: transform 0.3s;
+}
+
+/* Image */
+.img{
+    width: 150px;
+    border-radius: 12px;
+}
+
+/* Hover effect 🔥 */
+.card:hover{
+    transform: scale(1.1);
+}
+
+
+
+
