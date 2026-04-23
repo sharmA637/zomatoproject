@@ -1,0 +1,33 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.form{
+    background-color: antiquewhite;   
+    padding: 20px;
+    width: 250px;
+
+    display: flex;
+    flex-direction: column;
+}
+
+input{
+    padding: 8px;
+    margin: 10px 0;
+    width: 100%;
+}
+
+.btn{
+    margin-top: 15px;
+    padding: 10px;
+}
+
